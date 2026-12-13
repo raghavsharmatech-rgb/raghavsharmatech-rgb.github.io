@@ -132,7 +132,7 @@ nav .btn{min-height:40px;padding:0 16px;font-size:14px}
 </style>
 <section class="strip" aria-label="Key facts"><div class="wrap">
  <div><b><span class="cnt" data-n="5">5</span><i>+</i></b><span>years of Java and Spring Boot</span></div>
- <div><b><span class="cnt" data-n="4">4</span> cos</b><span>incl. an LMS for Ford and Siemens</span></div>
+ <div><b><span class="cnt" data-n="4">4</span> yrs</b><span>at Infosys, on an LMS for Ford and Siemens</span></div>
  <div><b><span class="cnt" data-n="28">28</span>K<i>+</i></b><span>impressions on my AI engineering posts</span></div>
  <div><b>Day <span class="cnt" data-n="1">1</span></b><span>available, no notice period</span></div>
 </div></section>
@@ -391,8 +391,7 @@ $('skillGrid').innerHTML=[
 $('jobs').innerHTML=[
  {now:1,when:"Aug 2026 – Present",t:"AI Engineer",o:"workxx.io · Startup",b:["Build multi-agent workflows with LangGraph, LangChain4j and Spring AI, and agent harnesses with the Claude Agent SDK and OpenAI Agents SDK","Built MCP servers in Java and Python to expose internal APIs and databases to agents","Evaluation harnesses with golden datasets, LLM-as-judge and regression tests in CI; OpenTelemetry and LangSmith tracing","Spring Boot LLM gateway for Claude, GPT and AWS Bedrock with routing, rate limiting and fallback"],s:["Java 21","Python","Spring AI","LangGraph","MCP","RAG","Kubernetes"]},
  {when:"Oct 2025 – Aug 2026",t:"Java & AI Developer",o:"Hazelview Investments · Toronto",b:["Microservices and REST APIs for investment portfolio and financial management apps with Java 21, Spring Boot and Spring Cloud","Event-driven architecture with Apache Kafka; security with Spring Security, OAuth2 and JWT","Tuned PostgreSQL queries for faster responses; Docker, Kubernetes/OpenShift and CI/CD with Jenkins and GitHub Actions"],s:["Java 21","Spring Boot","Kafka","PostgreSQL","Kubernetes"]},
- {when:"May 2021 – Jun 2023",t:"Software Engineer",o:"Infosys · Bengaluru, India",b:["Backend for an enterprise Learning Management Platform used by global clients including Ford and Siemens","Migrated applications from Java 16 to Java 17; built notification services for email, SMS, push and real-time messaging","Event-driven components with Kafka; SOAP and REST integrations; AWS and third-party API automation"],s:["Java 17","Spring Boot","Kafka","Cassandra","Elasticsearch","AWS"]},
- {when:"Jul 2019 – May 2021",t:"Software Engineer",o:"Platina Software · Delhi, India",b:["Backend for a configurable Laboratory Research Management System: workflows, orders, reports and sample management","Async processing with ActiveMQ, email and reporting modules, PostgreSQL design and tuning, Jenkins CI/CD"],s:["Java 8","Spring","Hibernate","ActiveMQ","PostgreSQL"]}
+ {when:"Jul 2019 – Jun 2023",t:"Software Engineer",o:"Infosys · Bengaluru, India",b:["Four years building enterprise backend systems with Java, Spring Boot and microservices","Backend for an enterprise Learning Management Platform used by global clients including Ford and Siemens","Migrated applications from Java 16 to Java 17; built notification services for email, SMS, push and real-time messaging","Event-driven components with Kafka; SOAP and REST integrations; AWS and third-party API automation"],s:["Java 17","Spring Boot","Kafka","Cassandra","Elasticsearch","AWS"]}
 ].map(j=>`<article class="card job${j.now?' now':''}"><div class="when">${j.when}</div><h3>${j.t}</h3><div class="org">${j.o}</div><ul>${j.b.map(x=>`<li>${x}</li>`).join('')}</ul><div class="tags">${j.s.map(x=>`<span>${x}</span>`).join('')}</div></article>`).join('');
 
 $('postGrid').innerHTML=[
