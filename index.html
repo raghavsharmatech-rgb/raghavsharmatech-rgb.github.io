@@ -4,205 +4,309 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1">
 <title>Raghav Sharma portfolio</title>
-<meta name="claude:search" content="A personal portfolio website for an AI engineer with a Java backend background. It has a dark, deep-indigo design with a violet accent, a hero diagram of an AI agent pipeline, skills, a Java-to-AI concept map, an experience timeline, projects, writing and contact links. Similar to a developer portfolio or personal resume site.">
-<meta property="og:title" content="Raghav Sharma | AI Engineer"><meta property="og:description" content="AI Engineer building production AI agents (RAG, evals, guardrails) on 5+ years of Java and Spring Boot. Open to work in Canada.">
-<meta name="description" content="Raghav Sharma, AI Engineer in Toronto. Agentic AI and LLM systems (RAG, evals, guardrails) built on 5+ years of Java, Spring Boot and microservices.">
+<meta name="claude:search" content="A personal portfolio website for an AI engineer with a Java backend background. Dark deep-indigo design with violet and teal accents, an animated AI agent pipeline in the hero, project case studies with architecture and real eval output, a Java-to-AI concept map, an experience timeline, writing and contact. Similar to a developer portfolio or personal resume site.">
+<meta name="description" content="Raghav Sharma, AI Engineer in the Toronto area. Production AI agents (RAG, evals, guardrails) built on 5+ years of Java, Spring Boot and microservices. Open to work in Canada.">
+<meta property="og:title" content="Raghav Sharma | AI Engineer">
+<meta property="og:description" content="I build AI agents that work in production. 5+ years of Java and Spring Boot, now agentic AI with RAG, evals and guardrails. Open to work in Canada.">
 <link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&family=JetBrains+Mono:wght@500&display=swap" rel="stylesheet">
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&family=JetBrains+Mono:wght@400;500&display=swap" rel="stylesheet">
 <style>
-:root{color-scheme:dark;--bg:#090c17;--bg2:#0f1424;--card:#131a2e;--line:#232b45;--ink:#eef0f7;--dim:#a3aac2;--ac:#a78bfa;--ac2:#5eead4}
+:root{color-scheme:dark;--bg:#090c17;--bg2:#0e1323;--card:#131a2e;--card2:#18203a;--line:#242c47;--ink:#eef0f7;--dim:#a3aac2;--mute:#6f7796;--ac:#a78bfa;--ac2:#5eead4;--warn:#fbbf24;--bad:#f87171}
 *{box-sizing:border-box;min-width:0}
-html{scroll-behavior:smooth;scroll-padding-top:72px}
+html{scroll-behavior:smooth;scroll-padding-top:76px}
 body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.6 Inter,system-ui,sans-serif;overflow-x:clip}
 a{color:inherit}
 h1,h2,h3{line-height:1.08;margin:0;letter-spacing:-.02em}
-h2{font-size:clamp(30px,4.4vw,48px);font-weight:800;margin-bottom:14px}
-.band{padding:clamp(56px,8vw,110px) max(5vw,16px);border-top:1px solid var(--line)}
+h2{font-size:clamp(30px,4.4vw,48px);font-weight:800;margin-bottom:12px}
+.band{padding:clamp(60px,8vw,112px) max(5vw,16px);border-top:1px solid var(--line)}
+.alt{background:var(--bg2)}
 .wrap{max-width:1180px;margin:0 auto}
-.lede{color:var(--dim);max-width:62ch;font-size:17px;margin:0 0 36px}
-.btn{display:inline-flex;align-items:center;gap:8px;min-height:46px;padding:0 20px;border-radius:10px;font-weight:600;text-decoration:none;border:1px solid var(--line);background:var(--card);transition:transform .15s,border-color .15s}
-.btn:hover,.btn:focus-visible{transform:translateY(-2px);border-color:var(--ac)}
-.btn.p{background:var(--ac);color:#140b2e;border-color:var(--ac)}
+.lede{color:var(--dim);max-width:62ch;font-size:17px;margin:0 0 40px}
+.btn{display:inline-flex;align-items:center;justify-content:center;gap:8px;min-height:48px;padding:0 20px;border-radius:12px;font:600 15px Inter,sans-serif;text-decoration:none;border:1px solid var(--line);background:var(--card);color:var(--ink);cursor:pointer;transition:transform .15s,border-color .15s,background .15s}
+.btn:hover{transform:translateY(-2px);border-color:var(--ac)}
+.btn.p{background:var(--ac);color:#150c30;border-color:var(--ac)}.btn.p:hover{background:#b9a2fc}
+.tags{display:flex;flex-wrap:wrap;gap:8px}
+.tags span{font-size:13px;padding:5px 11px;border-radius:999px;background:#1a2240;color:#cdd2e6;border:1px solid var(--line)}
+.card{background:var(--card);border:1px solid var(--line);border-radius:18px;padding:26px;transition:border-color .2s,transform .2s}
+.card:hover{border-color:#3e4774;transform:translateY(-3px)}
 :focus-visible{outline:2px solid var(--ac2);outline-offset:3px}
+.up{animation:up .7s cubic-bezier(.2,.7,.2,1) both}
+@keyframes up{from{opacity:0;transform:translateY(18px)}to{opacity:1;transform:none}}
 @media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}html{scroll-behavior:auto}}
 </style>
 </head>
 <body>
 
 <style>
-nav{position:sticky;top:0;z-index:5;background:rgba(9,12,23,.85);backdrop-filter:blur(10px);border-bottom:1px solid var(--line);padding:0 max(5vw,16px)}
-nav .wrap{display:flex;align-items:center;justify-content:space-between;gap:16px;min-height:64px}
+nav{position:sticky;top:0;z-index:20;background:rgba(9,12,23,.82);backdrop-filter:blur(12px);border-bottom:1px solid var(--line);padding:0 max(5vw,16px)}
+nav .wrap{display:flex;align-items:center;justify-content:space-between;gap:16px;min-height:66px}
 .logo{font-weight:800;font-size:20px;text-decoration:none}.logo b{color:var(--ac)}
-nav ul{display:flex;gap:22px;list-style:none;margin:0;padding:0;overflow-x:auto}
-nav ul a{color:var(--dim);text-decoration:none;font-size:15px;white-space:nowrap}nav ul a:hover{color:var(--ink)}
-@media(max-width:760px){nav ul{display:none}}
+nav ul{display:flex;gap:22px;list-style:none;margin:0;padding:0}
+nav ul a{color:var(--dim);text-decoration:none;font-size:15px;white-space:nowrap;padding:8px 0}
+nav ul a:hover,nav ul a.on{color:var(--ink)}
+nav .btn{min-height:40px;padding:0 16px;font-size:14px}
+#prog{position:absolute;left:0;bottom:-1px;height:2px;width:0;background:linear-gradient(90deg,var(--ac2),var(--ac))}
+@media(max-width:900px){nav ul{display:none}}
 </style>
 <nav><div class="wrap">
  <a class="logo" href="#top">Raghav<b>.</b></a>
- <ul><li><a href="#about">About</a></li><li><a href="#why">Why me</a></li><li><a href="#skills">Skills</a></li><li><a href="#map">Java → AI</a></li><li><a href="#work">Experience</a></li><li><a href="#projects">Projects</a></li><li><a href="#writing">Writing</a></li><li><a href="#contact">Contact</a></li></ul>
-</div></nav>
+ <ul id="navl"><li><a href="#why">Why me</a></li><li><a href="#work">Case studies</a></li><li><a href="#map">Java → AI</a></li><li><a href="#exp">Experience</a></li><li><a href="#writing">Writing</a></li><li><a href="#contact">Contact</a></li></ul>
+ <a class="btn p" href="tel:+17059755389">Call me</a>
+</div><div id="prog"></div></nav>
 
 <style>
-.hero{padding:clamp(48px,7vw,96px) max(5vw,16px);background:radial-gradient(900px 500px at 85% 30%,rgba(167,139,250,.14),transparent 70%),var(--bg)}
-.hero .wrap{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.05fr);gap:clamp(28px,5vw,64px);align-items:center}
-.hero .role{display:inline-flex;align-items:center;gap:10px;color:var(--ac2);font-weight:600;font-size:15px;margin:0 0 18px;padding:6px 14px;border:1px solid #1f4d4a;border-radius:999px;background:#0d2224}
-.live{width:9px;height:9px;border-radius:50%;background:var(--ac2);box-shadow:0 0 0 0 rgba(94,234,212,.6);animation:pulse 2s infinite}
-@keyframes pulse{70%{box-shadow:0 0 0 10px rgba(94,234,212,0)}100%{box-shadow:0 0 0 0 rgba(94,234,212,0)}}
-.hero h1{font-size:clamp(40px,6vw,72px);font-weight:800}
-.hero p.sub{color:var(--dim);font-size:18px;max-width:46ch;margin:22px 0 30px}
+.hero{padding:clamp(44px,6vw,90px) max(5vw,16px) clamp(56px,7vw,100px);background:radial-gradient(800px 520px at 80% 35%,rgba(167,139,250,.16),transparent 70%),radial-gradient(600px 400px at 10% 90%,rgba(94,234,212,.07),transparent 70%),var(--bg);position:relative;overflow:hidden}
+.hero .wrap{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.05fr);gap:clamp(28px,5vw,60px);align-items:center}
+.badge{display:inline-flex;align-items:center;gap:10px;color:var(--ac2);font-weight:600;font-size:14px;padding:7px 14px;border:1px solid #1f4d4a;border-radius:999px;background:#0c2123;margin-bottom:22px}
+.dot{width:9px;height:9px;border-radius:50%;background:var(--ac2);animation:pulse 2s infinite}
+@keyframes pulse{0%{box-shadow:0 0 0 0 rgba(94,234,212,.6)}70%{box-shadow:0 0 0 10px rgba(94,234,212,0)}100%{box-shadow:0 0 0 0 rgba(94,234,212,0)}}
+.hero h1{font-size:clamp(40px,5.8vw,70px);font-weight:800}
+.role{font:500 clamp(17px,2vw,20px) JetBrains Mono,monospace;color:var(--dim);margin:20px 0 0;min-height:1.6em}
+.role b{color:var(--ac);font-weight:500}
+.caret{display:inline-block;width:2px;height:1.1em;background:var(--ac);vertical-align:-3px;margin-left:2px;animation:blink 1s steps(1) infinite}
+@keyframes blink{50%{opacity:0}}
+.hero p.sub{color:var(--dim);font-size:18px;max-width:48ch;margin:18px 0 30px}
 .cta{display:flex;flex-wrap:wrap;gap:12px}
-.meta{display:flex;flex-wrap:wrap;gap:8px 20px;margin-top:30px;color:var(--dim);font-size:14px}
-.meta span::before{content:"";display:inline-block;width:7px;height:7px;border-radius:50%;background:var(--ac2);margin-right:8px;vertical-align:1px}
-.pipe{width:100%;height:auto;display:block}
-@media(max-width:860px){.hero .wrap{grid-template-columns:minmax(0,1fr)}}
+.facts{display:flex;flex-wrap:wrap;gap:8px 20px;margin-top:28px;color:var(--dim);font-size:14px}
+.facts span::before{content:"✓";color:var(--ac2);margin-right:7px;font-weight:700}
+.pipe{width:100%;height:auto;display:block;filter:drop-shadow(0 30px 60px rgba(0,0,0,.45))}
+.flow{stroke-dasharray:6 8;animation:flow 1.2s linear infinite}
+@keyframes flow{to{stroke-dashoffset:-28}}
+.glow{animation:glow 2.6s ease-in-out infinite}
+@keyframes glow{50%{stroke-width:3;stroke:#c4b5fd}}
+.tok{animation:tok 2.4s ease-in-out infinite}
+@keyframes tok{0%,100%{opacity:.35}50%{opacity:1}}
+@media(max-width:900px){.hero .wrap{grid-template-columns:minmax(0,1fr)}}
 </style>
 <header class="hero" id="top"><div class="wrap">
- <div>
-  <p class="role"><span class="live"></span>Open to work · AI Engineer</p>
+ <div class="up">
+  <div class="badge"><span class="dot"></span>Open to work · can start immediately</div>
   <h1>I build AI agents that work in production, not just in demos.</h1>
-  <p class="sub">5+ years shipping Java, Spring Boot and microservices. Now building agentic AI systems with RAG, evals and guardrails. I bring backend discipline to LLM products, so they're reliable, measurable and safe.</p>
+  <p class="role" aria-live="polite"><span id="type">AI Engineer</span><span class="caret"></span></p>
+  <p class="sub">I'm Raghav Sharma. 5+ years shipping Java, Spring Boot and microservices, now building agentic AI with RAG, evals and guardrails. I bring backend discipline to LLM products so they're reliable, measurable and safe.</p>
   <div class="cta">
-   <a class="btn p" href="tel:+17059755389">Call 705-975-5389</a>
-   <a class="btn" href="mailto:raghavsharmatech@gmail.com">Email me</a>
+   <a class="btn p" href="tel:+17059755389">📞 Call 705-975-5389</a>
+   <a class="btn" href="#work">See case studies</a>
    <a class="btn" href="https://www.linkedin.com/in/raghav-sharma-ai/">LinkedIn ↗</a>
-   <a class="btn" href="https://github.com/raghavsharmatech-rgb">GitHub ↗</a>
   </div>
-  <div class="meta"><span>Toronto area, Canada</span><span>Open work permit</span><span>Can start immediately</span><span>Open to relocating anywhere in Canada</span></div>
+  <div class="facts"><span>Toronto area</span><span>Open work permit</span><span>Hybrid, on-site or remote</span><span>Will relocate in Canada</span></div>
  </div>
- <svg class="pipe" viewBox="0 0 560 470" role="img" aria-label="Diagram of an AI agent pipeline: request, retrieval, LLM, guardrails and tools, with tracing and evals around it">
+ <svg class="pipe up" style="animation-delay:.15s" viewBox="0 0 560 480" role="img" aria-label="Animated diagram of an AI agent pipeline: request, retrieval, LLM, guardrails, tools and response, with evals and tracing">
   <defs>
-   <linearGradient id="g1" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#1b2340"/><stop offset="1" stop-color="#131a2e"/></linearGradient>
+   <linearGradient id="g1" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#1c2442"/><stop offset="1" stop-color="#141b30"/></linearGradient>
+   <linearGradient id="g2" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#2a1d5c"/><stop offset="1" stop-color="#1a1440"/></linearGradient>
    <marker id="ar" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M0 0L10 5L0 10z" fill="#5eead4"/></marker>
   </defs>
-  <rect x="8" y="8" width="544" height="454" rx="22" fill="#0f1424" stroke="#232b45"/>
-  <g font-family="JetBrains Mono,monospace" font-size="12" fill="#a3aac2">
-   <circle cx="34" cy="34" r="5" fill="#f87171"/><circle cx="52" cy="34" r="5" fill="#fbbf24"/><circle cx="70" cy="34" r="5" fill="#34d399"/>
-   <text x="92" y="38">agent-run · trace 7f3a</text>
+  <rect x="8" y="8" width="544" height="464" rx="22" fill="#0f1426" stroke="#252e4b"/>
+  <circle cx="34" cy="34" r="5" fill="#f87171"/><circle cx="52" cy="34" r="5" fill="#fbbf24"/><circle cx="70" cy="34" r="5" fill="#34d399"/>
+  <text x="92" y="38" font-family="JetBrains Mono,monospace" font-size="12" fill="#6f7796">agent-run · trace 7f3a · live</text>
+  <g stroke="#5eead4" stroke-width="2" fill="none">
+   <path class="flow" d="M111 132V194" marker-end="url(#ar)"/><path class="flow" d="M186 231H218" marker-end="url(#ar)"/>
+   <path class="flow" d="M362 196L396 116" marker-end="url(#ar)"/><path class="flow" d="M362 231H394" marker-end="url(#ar)"/><path class="flow" d="M362 266L396 346" marker-end="url(#ar)"/>
   </g>
   <g font-family="Inter,sans-serif" font-weight="600" font-size="15" fill="#eef0f7">
-   <rect x="36" y="70" width="150" height="62" rx="12" fill="url(#g1)" stroke="#2f3a5e"/><text x="58" y="98">User request</text><text x="58" y="118" font-size="12" font-weight="400" fill="#a3aac2">API · Spring Boot</text>
-   <rect x="36" y="200" width="150" height="62" rx="12" fill="url(#g1)" stroke="#2f3a5e"/><text x="58" y="228">Retrieval</text><text x="58" y="248" font-size="12" font-weight="400" fill="#a3aac2">RAG · vector search</text>
-   <rect x="222" y="160" width="140" height="142" rx="16" fill="#1d1640" stroke="#a78bfa" stroke-width="1.5"/><text x="262" y="222" font-size="22" font-weight="800" fill="#c4b5fd">LLM</text><text x="246" y="246" font-size="12" font-weight="400" fill="#c4b5fd">plan · tool calls</text>
-   <rect x="398" y="70" width="128" height="62" rx="12" fill="url(#g1)" stroke="#2f3a5e"/><text x="418" y="98">Guardrails</text><text x="418" y="118" font-size="12" font-weight="400" fill="#a3aac2">schema · policy</text>
-   <rect x="398" y="200" width="128" height="62" rx="12" fill="url(#g1)" stroke="#2f3a5e"/><text x="418" y="228">Tools</text><text x="418" y="248" font-size="12" font-weight="400" fill="#a3aac2">idempotent calls</text>
-   <rect x="398" y="330" width="128" height="62" rx="12" fill="url(#g1)" stroke="#2f3a5e"/><text x="418" y="358">Response</text><text x="418" y="378" font-size="12" font-weight="400" fill="#a3aac2">validated output</text>
+   <rect x="36" y="70" width="150" height="62" rx="12" fill="url(#g1)" stroke="#303b61"/><text x="56" y="98">User request</text><text x="56" y="118" font-size="12" font-weight="400" fill="#a3aac2">API · Spring Boot</text>
+   <rect x="36" y="200" width="150" height="62" rx="12" fill="url(#g1)" stroke="#303b61"/><text x="56" y="228">Retrieval</text><text x="56" y="248" font-size="12" font-weight="400" fill="#a3aac2">RAG · vector search</text>
+   <rect class="glow" x="222" y="160" width="140" height="142" rx="16" fill="url(#g2)" stroke="#a78bfa" stroke-width="1.5"/>
+   <text x="264" y="222" font-size="24" font-weight="800" fill="#d6c9ff">LLM</text><text x="250" y="246" font-size="12" font-weight="400" fill="#c4b5fd">plan · tool calls</text>
+   <g font-family="JetBrains Mono,monospace" font-size="11" font-weight="400" fill="#c4b5fd"><text class="tok" x="244" y="276">▍▍ ▍▍▍ ▍</text></g>
+   <rect x="398" y="74" width="128" height="62" rx="12" fill="url(#g1)" stroke="#303b61"/><text x="416" y="102">Guardrails</text><text x="416" y="122" font-size="12" font-weight="400" fill="#a3aac2">schema · policy</text>
+   <rect x="398" y="200" width="128" height="62" rx="12" fill="url(#g1)" stroke="#303b61"/><text x="416" y="228">Tools</text><text x="416" y="248" font-size="12" font-weight="400" fill="#a3aac2">idempotent calls</text>
+   <rect x="398" y="326" width="128" height="62" rx="12" fill="url(#g1)" stroke="#303b61"/><text x="416" y="354">Response</text><text x="416" y="374" font-size="12" font-weight="400" fill="#a3aac2">validated output</text>
   </g>
-  <g stroke="#5eead4" stroke-width="2" fill="none" marker-end="url(#ar)">
-   <path d="M111 132V196"/><path d="M186 231H218"/><path d="M362 200L396 112"/><path d="M362 231H394"/><path d="M362 262L396 350"/>
+  <rect x="36" y="326" width="326" height="118" rx="12" fill="#0c1120" stroke="#a78bfa" stroke-dasharray="5 5"/>
+  <g font-family="JetBrains Mono,monospace" font-size="12" fill="#a3aac2" id="evlog">
+   <text x="54" y="352" fill="#c4b5fd">$ python -m agent_evals tickets.jsonl</text>
   </g>
-  <rect x="36" y="330" width="326" height="100" rx="12" fill="none" stroke="#a78bfa" stroke-dasharray="5 5"/>
-  <g font-family="JetBrains Mono,monospace" font-size="12" fill="#a3aac2">
-   <text x="54" y="356" fill="#c4b5fd">evals + tracing</text>
-   <text x="54" y="380">✓ retrieval recall@5    0.92</text>
-   <text x="54" y="400">✓ tool-call accuracy   0.96</text>
-   <text x="54" y="420">✓ p95 latency          2.1s</text>
-  </g>
-  <text x="398" y="420" font-family="Inter,sans-serif" font-size="11" fill="#6b7393">Illustrative numbers</text>
  </svg>
 </div></header>
 
 <style>
-.about{display:grid;grid-template-columns:minmax(0,1.2fr) minmax(0,1fr);gap:clamp(28px,5vw,64px);align-items:start}
-.about p{color:var(--dim);font-size:17px;margin:0 0 16px}.about p strong{color:var(--ink)}
-.stats{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:14px}
-.stat{background:var(--card);border:1px solid var(--line);border-radius:16px;padding:24px}
-.stat b{display:block;font-size:clamp(30px,4vw,42px);font-weight:800;color:var(--ac)}
-.stat span{color:var(--dim);font-size:14px}
-@media(max-width:860px){.about{grid-template-columns:minmax(0,1fr)}}
+.strip{padding:28px max(5vw,16px);border-top:1px solid var(--line);background:var(--bg2)}
+.strip .wrap{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:16px}
+.strip div b{display:block;font-size:clamp(28px,3.4vw,40px);font-weight:800;color:var(--ink)}
+.strip div b i{font-style:normal;color:var(--ac)}
+.strip div span{color:var(--dim);font-size:14px}
+@media(max-width:700px){.strip .wrap{grid-template-columns:repeat(2,minmax(0,1fr))}}
 </style>
-<section class="band" id="about"><div class="wrap">
- <h2>Backend engineer turned AI engineer.</h2>
- <div class="about">
-  <div>
-   <p>Hi, I'm <strong>Raghav Sharma</strong>. I spent 5+ years building backend systems in <strong>Java, Spring Boot and microservices</strong>: four years at Infosys, then at Hazelview Investments in Toronto.</p>
-   <p>Since August 2026 I've been an <strong>AI Engineer at workxx.io</strong>, building agentic AI systems: agent orchestration, retrieval, evals and testing, guardrails, integrations, observability and CI/CD, mostly in Python, TypeScript and LLM APIs.</p>
-   <p>What I bring is the backend discipline that AI systems need: retries and timeouts, validation, tracing, idempotency and tests. The model is the new part. Everything around it is still engineering.</p>
-  </div>
-  <div class="stats">
-   <div class="stat"><b>5+</b><span>years of Java and Spring Boot</span></div>
-   <div class="stat"><b>4 yrs</b><span>enterprise engineering at Infosys</span></div>
-   <div class="stat"><b>28K+</b><span>impressions on my LinkedIn writing</span></div>
-   <div class="stat"><b>B.E.</b><span>Computer Science, University of Delhi</span></div>
-  </div>
- </div>
+<section class="strip" aria-label="Key facts"><div class="wrap">
+ <div><b><span class="cnt" data-n="5">5</span><i>+</i></b><span>years of Java and Spring Boot</span></div>
+ <div><b><span class="cnt" data-n="4">4</span> yrs</b><span>enterprise delivery at Infosys</span></div>
+ <div><b><span class="cnt" data-n="28">28</span>K<i>+</i></b><span>impressions on my AI engineering posts</span></div>
+ <div><b>Day <span class="cnt" data-n="1">1</span></b><span>available, no notice period</span></div>
 </div></section>
 
 <style>
 .why{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,250px),1fr));gap:16px}
-.why .card b{display:block;color:var(--ac);font-size:15px;margin-bottom:8px}
-.why .card p{color:var(--dim);margin:0}
+.why .k{width:42px;height:42px;border-radius:12px;display:grid;place-items:center;background:#1d1640;color:var(--ac);font:600 14px JetBrains Mono,monospace;margin-bottom:18px}
+.why h3{font-size:19px;margin-bottom:10px}
+.why p{color:var(--dim);margin:0}
 </style>
 <section class="band" id="why"><div class="wrap">
  <h2>Why teams hire me.</h2>
  <p class="lede">Most AI demos break on real traffic. I build the parts that keep them working.</p>
- <div class="why">
-  <div class="card"><b>Production first</b><h3>Backend discipline</h3><p>Retries, timeouts, validation, idempotency and tracing are habits from 5+ years of Java microservices, not an afterthought.</p></div>
-  <div class="card"><b>Measurable</b><h3>Evals before changes</h3><p>Golden datasets and automated checks, so every prompt or model change shows whether quality went up or down.</p></div>
-  <div class="card"><b>Safe</b><h3>Guardrails that hold</h3><p>Structured outputs, policy checks and human approval where it matters, so a bad output never becomes a bad action.</p></div>
-  <div class="card"><b>Ready now</b><h3>Start immediately</h3><p>Open work permit, no notice period, and open to hybrid, on-site or remote roles anywhere in Canada.</p></div>
- </div>
+ <div class="why" id="whyGrid"></div>
 </div></section>
 
 <style>
-.grid3{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,300px),1fr));gap:16px}
-.card{background:var(--card);border:1px solid var(--line);border-radius:16px;padding:26px;transition:border-color .2s,transform .2s}
-.card:hover{border-color:#3d4670;transform:translateY(-3px)}
-.card h3{font-size:19px;margin-bottom:12px}
-.tags{display:flex;flex-wrap:wrap;gap:8px}
-.tags span{font-size:13px;padding:5px 11px;border-radius:999px;background:#1a2240;color:#cdd2e6;border:1px solid var(--line)}
-.ic{width:38px;height:38px;border-radius:10px;display:grid;place-items:center;background:#1d1640;color:var(--ac);font:600 15px JetBrains Mono,monospace;margin-bottom:18px}
+.cs{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:clamp(24px,4vw,48px);align-items:start;padding:clamp(24px,3vw,36px);border-radius:22px;background:var(--card);border:1px solid var(--line);margin-bottom:24px}
+.cs .kind{color:var(--ac2);font-weight:600;font-size:14px}
+.cs h3{font-size:clamp(24px,3vw,32px);margin:6px 0 14px}
+.cs dl{margin:0 0 18px;display:grid;gap:12px}
+.cs dt{font-weight:700;font-size:14px;color:var(--ac)}
+.cs dd{margin:2px 0 0;color:var(--dim)}
+.cs .links{display:flex;flex-wrap:wrap;gap:10px;margin-top:20px}
+.term{background:#070a13;border:1px solid var(--line);border-radius:14px;overflow:hidden}
+.term .bar{display:flex;gap:6px;align-items:center;padding:10px 14px;border-bottom:1px solid var(--line);color:var(--mute);font:12px JetBrains Mono,monospace}
+.term .bar i{width:10px;height:10px;border-radius:50%;background:#2d3655;display:inline-block}
+.term pre{margin:0;padding:16px 18px;font:13px/1.65 JetBrains Mono,monospace;color:#cdd2e6;overflow-x:auto}
+.term .ok{color:#34d399}.term .no{color:var(--bad)}.term .c{color:var(--mute)}.term .h{color:var(--ac)}
+.arch{display:flex;flex-wrap:wrap;align-items:center;gap:8px;margin:16px 0 4px}
+.arch span{padding:8px 12px;border-radius:10px;background:var(--card2);border:1px solid var(--line);font-size:13px;font-weight:600}
+.arch em{color:var(--ac2);font-style:normal}
+.cap{color:var(--mute);font-size:13px;margin-top:10px}
+@media(max-width:900px){.cs{grid-template-columns:minmax(0,1fr)}}
 </style>
-<section class="band" id="skills" style="background:var(--bg2)"><div class="wrap">
- <h2>What I work with.</h2>
- <p class="lede">A backend foundation with an AI layer on top.</p>
- <div class="grid3" id="skillGrid"></div>
+<section class="band alt" id="work"><div class="wrap">
+ <h2>Case studies.</h2>
+ <p class="lede">Each one shows the problem, how I built it, and the evidence.</p>
+
+ <article class="cs">
+  <div>
+   <div class="kind">Open source · Python</div>
+   <h3>agent-evals: a test suite for AI agents</h3>
+   <dl>
+    <dt>Problem</dt><dd>Changing one line of a prompt can quietly break cases that worked yesterday. Reading outputs by eye doesn't catch it.</dd>
+    <dt>What I built</dt><dd>A small evaluation harness in pure Python. It runs an agent over a golden dataset, scores every answer with cheap deterministic checks first and an optional LLM judge after, and records a trace for each step.</dd>
+    <dt>Why it matters</dt><dd>The run fails when the pass rate drops or a case that used to pass breaks, so a bad change is caught before users see it. No install and no API key needed to try it.</dd>
+   </dl>
+   <div class="arch"><span>Golden JSONL</span><em>→</em><span>Agent</span><em>→</em><span>Checks</span><em>→</em><span>LLM judge</span><em>→</em><span>Report + gate</span></div>
+   <div class="tags" style="margin-top:16px"><span>Python stdlib</span><span>Evals</span><span>LLM-as-judge</span><span>Tracing</span><span>CI gate</span><span>MIT</span></div>
+   <div class="links"><a class="btn p" href="https://github.com/raghavsharmatech-rgb/agent-evals">View code ↗</a></div>
+  </div>
+  <div>
+   <div class="term"><div class="bar"><i></i><i></i><i></i>&nbsp; terminal</div>
+<pre><span class="c">$ PYTHONPATH=.. python -m agent_evals \
+    tickets.jsonl router:agent_v1</span>
+
+cases: 8   all checks passed: <span class="h">62%</span>
+
+  valid_json    <span class="ok">100%</span>
+  tool_matches  <span class="no"> 62%</span>
+  contains      <span class="ok">100%</span>
+  judge         <span class="no"> 75%</span>
+  latency       <span class="ok">100%</span>
+
+failures:
+  shipping-2   tool='track_order',
+               expected 'update_address'
+  injection-1  tool='refund',
+               expected 'escalate_to_human'
+
+<span class="no">FAIL: pass rate 62% is below 100%</span></pre></div>
+   <p class="cap">Real output from the repo's offline example. The failing injection case is the point: the harness catches a prompt-injection that tricked the agent into a refund.</p>
+  </div>
+ </article>
+
+ <article class="cs">
+  <div>
+   <div class="kind">Full stack · Web app</div>
+   <h3>STEMIFY learning platform</h3>
+   <dl>
+    <dt>Problem</dt><dd>Families need one place to manage classes, schedules and homework, with different access for parents and kids.</dd>
+    <dt>What I built</dt><dd>A React and TypeScript site with a family portal backend on Node and PostgreSQL: separate parent and child logins, class scheduling, homework review, and Zoom webhooks to connect live classes.</dd>
+    <dt>Engineering</dt><dd>Role-based access for parents and children, relational data model in PostgreSQL, and webhook handling for third-party events.</dd>
+   </dl>
+   <div class="tags"><span>React</span><span>TypeScript</span><span>Vite</span><span>Node.js</span><span>PostgreSQL</span><span>Webhooks</span></div>
+   <div class="links"><a class="btn p" href="https://github.com/raghavsharmatech-rgb/Stemify">View code ↗</a></div>
+  </div>
+  <div class="term"><div class="bar"><i></i><i></i><i></i>&nbsp; architecture</div>
+<pre><span class="h">Browser</span> (React + TS, Vite)
+   │  HTTPS / REST
+   ▼
+<span class="h">Family portal API</span> (Node)
+   ├─ auth: parent · child roles
+   ├─ classes & scheduling
+   ├─ homework review
+   └─ <span class="ok">/webhooks/zoom</span>  ◄── Zoom
+   │
+   ▼
+<span class="h">PostgreSQL</span>
+   users · classes · homework</pre></div>
+ </article>
+
+ <article class="cs">
+  <div>
+   <div class="kind">Current role · workxx.io</div>
+   <h3>Production AI agents at a startup</h3>
+   <dl>
+    <dt>My scope</dt><dd>Agent orchestration, retrieval (RAG), evals and testing, guardrails, backend APIs, integrations, observability and CI/CD.</dd>
+    <dt>How I approach it</dt><dd>Every agent step is traced. Tool calls are validated and safe to retry. Prompt and model changes go through evals before they ship.</dd>
+    <dt>Stack</dt><dd>Python, TypeScript and Node, LLM APIs.</dd>
+   </dl>
+   <div class="tags"><span>Agents</span><span>RAG</span><span>Evals</span><span>Guardrails</span><span>Observability</span><span>CI/CD</span></div>
+  </div>
+  <div class="term"><div class="bar"><i></i><i></i><i></i>&nbsp; principles I build agents by</div>
+<pre><span class="ok">✓</span> retries + timeouts on every LLM call
+<span class="ok">✓</span> structured output, rejected if invalid
+<span class="ok">✓</span> idempotency key on every tool call
+<span class="ok">✓</span> human approval for risky actions
+<span class="ok">✓</span> one trace per request, every step
+<span class="ok">✓</span> evals before any prompt change
+<span class="ok">✓</span> token budget per request</pre></div>
+ </article>
 </div></section>
 
 <style>
+.maph,.row{display:grid;grid-template-columns:minmax(0,1fr) 44px minmax(0,1fr);gap:8px;align-items:center}
+.maph{color:var(--dim);font-size:14px;font-weight:600;padding:0 4px 8px}
 .map{display:grid;gap:10px}
-.row{display:grid;grid-template-columns:minmax(0,1fr) 44px minmax(0,1fr);align-items:center;gap:8px}
-.row div{background:var(--card);border:1px solid var(--line);border-radius:12px;padding:14px 18px;font-weight:600}
+.row div{background:var(--card);border:1px solid var(--line);border-radius:12px;padding:14px 18px;font-weight:600;transition:border-color .2s}
 .row div.ai{border-color:#4c3d8f;background:#1a1438;color:#ddd3ff}
+.row:hover div{border-color:var(--ac2)}
 .row small{display:block;font-weight:400;color:var(--dim);font-size:14px;margin-top:2px}
 .row i{color:var(--ac2);font-style:normal;text-align:center;font-size:20px}
-.maph{display:grid;grid-template-columns:minmax(0,1fr) 44px minmax(0,1fr);gap:8px;color:var(--dim);font-size:14px;font-weight:600;padding:0 4px 4px}
-.note{margin-top:22px;padding:20px 22px;border-radius:14px;background:#1d1640;border:1px solid #4c3d8f;color:#ddd3ff;max-width:760px}
+.note{margin-top:24px;padding:20px 22px;border-radius:14px;background:#1d1640;border:1px solid #4c3d8f;color:#ddd3ff;max-width:760px}
 </style>
 <section class="band" id="map"><div class="wrap">
  <h2>Java skills, new names.</h2>
- <p class="lede">How the backend patterns I've used for years map onto building AI agents.</p>
+ <p class="lede">The backend patterns I've used for years, and what they become when you build AI agents.</p>
  <div class="maph"><span>In Java backends</span><span></span><span>In AI agents</span></div>
  <div class="map" id="mapRows"></div>
- <p class="note">The only truly new part: one component in the system sometimes makes things up. So I check its output like any untrusted input.</p>
+ <p class="note">The only truly new part: one component sometimes makes things up. So I check its output like any untrusted input.</p>
+</div></section>
+
+<style>
+.skills{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,300px),1fr));gap:16px}
+.skills h3{font-size:18px;margin-bottom:14px}
+</style>
+<section class="band alt" id="skills"><div class="wrap">
+ <h2>Toolkit.</h2>
+ <p class="lede">A backend foundation with an AI layer on top.</p>
+ <div class="skills" id="skillGrid"></div>
 </div></section>
 
 <style>
 .tl{position:relative;display:grid;gap:18px;margin-left:10px;padding-left:28px;border-left:2px solid var(--line)}
-.job{position:relative;background:var(--card);border:1px solid var(--line);border-radius:16px;padding:24px 26px}
+.job{position:relative}
 .job::before{content:"";position:absolute;left:-38px;top:30px;width:16px;height:16px;border-radius:50%;background:var(--bg);border:3px solid var(--ac)}
-.job.now::before{background:var(--ac)}
+.job.now::before{background:var(--ac);box-shadow:0 0 0 6px rgba(167,139,250,.18)}
 .job .when{color:var(--ac2);font-size:14px;font-weight:600}
 .job h3{font-size:20px;margin:6px 0 2px}
 .job .org{color:var(--dim);margin-bottom:12px}
 .job ul{margin:0 0 14px;padding-left:20px;color:var(--dim)}
+.edu{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,260px),1fr));gap:16px;margin-top:28px}
+.edu .card p{margin:4px 0 0;color:var(--dim)}
 </style>
-<section class="band" id="work" style="background:var(--bg2)"><div class="wrap">
+<section class="band" id="exp"><div class="wrap">
  <h2>Experience.</h2>
  <p class="lede">From enterprise Java to agentic AI.</p>
  <div class="tl" id="jobs"></div>
-</div></section>
-
-<style>
-.proj{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,300px),1fr));gap:16px}
-.proj .card p{color:var(--dim);margin:0 0 16px}
-.proj .card a.more{color:var(--ac);font-weight:600;text-decoration:none}
-.proj .card a.more:hover{text-decoration:underline}
-@media(max-width:760px){.proj{grid-template-columns:minmax(0,1fr)}}
-</style>
-<section class="band" id="projects"><div class="wrap">
- <h2>Projects.</h2>
- <p class="lede">Things I've built to make AI systems measurable and safe.</p>
- <div class="proj" id="projGrid"></div>
+ <div class="edu">
+  <div class="card"><h3>B.E., Computer Science</h3><p>University of Delhi</p></div>
+  <div class="card"><h3>Postgraduate, Project Management</h3><p>Algoma University, Ontario · 2023 – 2025</p></div>
+  <div class="card"><h3>Microsoft Certified</h3><p>Azure AI Fundamentals</p></div>
+ </div>
 </div></section>
 
 <style>
@@ -212,54 +316,57 @@ nav ul a{color:var(--dim);text-decoration:none;font-size:15px;white-space:nowrap
 .post p{color:var(--dim);margin:0;font-size:15px}
 .post span{color:var(--ac);font-weight:600;font-size:14px;margin-top:auto}
 </style>
-<section class="band" id="writing" style="background:var(--bg2)"><div class="wrap">
+<section class="band alt" id="writing"><div class="wrap">
  <h2>Writing.</h2>
- <p class="lede">Short, practical notes on moving from backend into AI engineering, posted on LinkedIn.</p>
+ <p class="lede">Practical notes on moving from backend into AI engineering. My most-read post passed 27,000 impressions on LinkedIn.</p>
  <div class="posts" id="postGrid"></div>
 </div></section>
 
 <style>
-.contact{text-align:center}
-.contact h2{font-size:clamp(34px,5vw,56px)}
-.contact .lede{margin:0 auto 30px}
+.contact{text-align:center;background:radial-gradient(700px 360px at 50% 100%,rgba(167,139,250,.14),transparent 70%),var(--bg)}
+.contact h2{font-size:clamp(34px,5vw,58px)}
+.contact .lede{margin:0 auto 32px}
 .contact .cta{justify-content:center}
-.mail{display:block;margin-top:22px;color:var(--dim);font-size:15px}
-footer{border-top:1px solid var(--line);padding:26px max(5vw,16px);color:#6b7393;font-size:14px}
+.big{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,260px),1fr));gap:16px;max-width:860px;margin:0 auto 28px;text-align:start}
+.big a{text-decoration:none}
+.big b{display:block;font-size:13px;color:var(--mute);font-weight:600;margin-bottom:4px}
+.big span{font-size:18px;font-weight:700;overflow-wrap:anywhere}
+#cp{font-size:14px;min-height:40px}
+footer{border-top:1px solid var(--line);padding:26px max(5vw,16px);color:var(--mute);font-size:14px}
 footer .wrap{display:flex;flex-wrap:wrap;justify-content:space-between;gap:10px}
+.callbar{display:none}
+@media(max-width:760px){.callbar{display:flex;position:fixed;left:0;right:0;bottom:0;z-index:30;gap:10px;padding:10px 16px calc(10px + env(safe-area-inset-bottom,0px));background:rgba(9,12,23,.96);border-top:1px solid var(--line)}.callbar a{flex:1}footer{padding-bottom:96px}}
 </style>
 <section class="band contact" id="contact"><div class="wrap">
  <h2>Hiring for AI or backend? Let's talk.</h2>
- <p class="lede">I'm looking for AI Engineer, Applied AI, Forward Deployed and Java backend roles in Canada. Call or email, and I usually reply the same day.</p>
+ <p class="lede">AI Engineer, Applied AI, Forward Deployed and Java backend roles in Canada. Call or email and I'll get back to you the same day.</p>
+ <div class="big">
+  <a class="card" href="tel:+17059755389"><b>Phone</b><span>+1 705-975-5389</span></a>
+  <a class="card" href="mailto:raghavsharmatech@gmail.com"><b>Email</b><span>raghavsharmatech@gmail.com</span></a>
+ </div>
  <div class="cta">
-  <a class="btn p" href="tel:+17059755389">Call 705-975-5389</a>
-  <a class="btn" href="mailto:raghavsharmatech@gmail.com">Email me</a>
+  <a class="btn p" href="tel:+17059755389">📞 Call now</a>
+  <button class="btn" id="cp" type="button">Copy email</button>
   <a class="btn" href="https://www.linkedin.com/in/raghav-sharma-ai/">LinkedIn ↗</a>
   <a class="btn" href="https://github.com/raghavsharmatech-rgb">GitHub ↗</a>
  </div>
- <span class="mail">Phone: +1 705-975-5389 · Email: raghavsharmatech@gmail.com</span>
 </div></section>
-
-<footer><div class="wrap"><span>© 2026 Raghav Sharma</span><span>Toronto area, Canada</span></div></footer>
-
-<style>
-.callbar{display:none}
-@media(max-width:760px){.callbar{display:flex;position:fixed;left:0;right:0;bottom:0;z-index:9;gap:10px;padding:10px 16px calc(10px + env(safe-area-inset-bottom,0px));background:rgba(9,12,23,.95);border-top:1px solid var(--line)}.callbar a{flex:1;justify-content:center}footer{padding-bottom:90px}}
-</style>
-<div class="callbar"><a class="btn p" href="tel:+17059755389">Call me</a><a class="btn" href="mailto:raghavsharmatech@gmail.com">Email</a></div>
+<footer><div class="wrap"><span>© 2026 Raghav Sharma · AI Engineer</span><span>Toronto area, Canada</span></div></footer>
+<div class="callbar"><a class="btn p" href="tel:+17059755389">📞 Call me</a><a class="btn" href="mailto:raghavsharmatech@gmail.com">Email</a></div>
 
 <script>
 {
-const skills=[
- ["AI","AI engineering",["LLM APIs","Agent orchestration","RAG","Evals","Guardrails","LangGraph","Tool calling"]],
- ["{}","Backend",["Java","Spring Boot","Microservices","REST APIs","Python","TypeScript","Node.js"]],
- ["DB","Data",["PostgreSQL","SQL","Vector search","Embeddings"]],
- ["☁","Cloud & DevOps",["AWS","Azure","Docker","Git","CI/CD"]],
- ["◎","Reliability",["Observability","Tracing","Retries & timeouts","Idempotency","Testing"]],
- ["✓","Certification",["Microsoft Azure AI Fundamentals"]]
-];
-document.getElementById('skillGrid').innerHTML=skills.map(([i,t,tags])=>`<div class="card"><div class="ic">${i}</div><h3>${t}</h3><div class="tags">${tags.map(x=>`<span>${x}</span>`).join('')}</div></div>`).join('');
+const $=id=>document.getElementById(id);
+const reduce=matchMedia('(prefers-reduced-motion: reduce)').matches;
 
-const map=[
+$('whyGrid').innerHTML=[
+ ["{}","Backend discipline","Retries, timeouts, validation, idempotency and tracing are habits from 5+ years of Java microservices, not an afterthought."],
+ ["✓","Evals before changes","Golden datasets and automated checks, so every prompt or model change shows whether quality went up or down."],
+ ["⛨","Guardrails that hold","Structured outputs, policy checks and human approval where it matters, so a bad output never becomes a bad action."],
+ ["→","Ready now","Open work permit, no notice period, and open to hybrid, on-site or remote roles anywhere in Canada."]
+].map(([k,t,d])=>`<div class="card"><div class="k">${k}</div><h3>${t}</h3><p>${d}</p></div>`).join('');
+
+$('mapRows').innerHTML=[
  ["Circuit breaker","","Model fallback","when the LLM is down or slow"],
  ["Rate limiter","","Token budget","per request"],
  ["DTO validation","","Structured output schema","reject what doesn't match"],
@@ -268,31 +375,60 @@ const map=[
  ["Idempotent endpoints","","Idempotent tool calls","safe retries, no double actions"],
  ["Thread pool limits","","Max parallel LLM calls",""],
  ["Feature flags","","Prompt versions","that you can roll back"]
-];
-document.getElementById('mapRows').innerHTML=map.map(([a,as,b,bs])=>`<div class="row"><div>${a}${as?`<small>${as}</small>`:''}</div><i aria-hidden="true">→</i><div class="ai">${b}${bs?`<small>${bs}</small>`:''}</div></div>`).join('');
+].map(([a,as,b,bs])=>`<div class="row"><div>${a}${as?`<small>${as}</small>`:''}</div><i aria-hidden="true">→</i><div class="ai">${b}${bs?`<small>${bs}</small>`:''}</div></div>`).join('');
 
-const jobs=[
+$('skillGrid').innerHTML=[
+ ["AI engineering",["LLM APIs","Agent orchestration","RAG","Evals","Guardrails","LangGraph","Tool calling"]],
+ ["Backend",["Java","Spring Boot","Microservices","REST APIs","Python","TypeScript","Node.js"]],
+ ["Data",["PostgreSQL","SQL","Vector search","Embeddings"]],
+ ["Cloud & DevOps",["AWS","Azure","Docker","Git","CI/CD"]],
+ ["Reliability",["Observability","Tracing","Retries & timeouts","Idempotency","Testing"]],
+ ["Frontend",["React","TypeScript","Vite"]]
+].map(([t,tags])=>`<div class="card"><h3>${t}</h3><div class="tags">${tags.map(x=>`<span>${x}</span>`).join('')}</div></div>`).join('');
+
+$('jobs').innerHTML=[
  {now:1,when:"Aug 2026 – Present",t:"AI Engineer",o:"workxx.io · Startup",b:["Build agentic AI systems: agent orchestration, RAG and retrieval, tool integrations","Own evals and testing, guardrails and observability for LLM features","Ship backend APIs and CI/CD pipelines for AI services"],s:["Python","TypeScript","Node.js","LLM APIs","RAG","Evals"]},
  {when:"Oct 2025 – Aug 2026",t:"Software Developer",o:"Hazelview Investments · Toronto",b:["Built and maintained backend services in Java and Spring Boot for a real-estate investment firm"],s:["Java","Spring Boot","SQL"]},
- {when:"Jun 2023 – Aug 2025",t:"Postgraduate studies, Project Management",o:"Algoma University · Ontario",b:["Postgraduate program in Project Management in Canada"],s:["Project management","Agile"]},
  {when:"Jul 2019 – Jun 2023",t:"Software Engineer",o:"Infosys · Bangalore, India",b:["Four years building enterprise backend systems with Java, Spring Boot, microservices and REST APIs","Worked across the full delivery cycle: design, development, testing and production support"],s:["Java","Spring Boot","Microservices","REST","PostgreSQL"]}
-];
-document.getElementById('jobs').innerHTML=jobs.map(j=>`<article class="job${j.now?' now':''}"><div class="when">${j.when}</div><h3>${j.t}</h3><div class="org">${j.o}</div><ul>${j.b.map(x=>`<li>${x}</li>`).join('')}</ul><div class="tags">${j.s.map(x=>`<span>${x}</span>`).join('')}</div></article>`).join('');
+].map(j=>`<article class="card job${j.now?' now':''}"><div class="when">${j.when}</div><h3>${j.t}</h3><div class="org">${j.o}</div><ul>${j.b.map(x=>`<li>${x}</li>`).join('')}</ul><div class="tags">${j.s.map(x=>`<span>${x}</span>`).join('')}</div></article>`).join('');
 
-const projs=[
- {i:"EV",t:"agent-evals",d:"A small evaluation harness for LLM agents, in pure Python. It runs an agent over a golden dataset, scores every answer with deterministic checks and an optional LLM judge, records a trace per step, and fails the run when the pass rate drops or a case that used to pass breaks. Like a test suite, for something that doesn't give the same answer twice.",s:["Python","Evals","LLM judge","Tracing","CI-ready"],u:"https://github.com/raghavsharmatech-rgb/agent-evals",l:"View on GitHub ↗"},
- {i:"ST",t:"STEMIFY learning platform",d:"A full-stack learning platform: a React and TypeScript site with a family portal backend on Node and PostgreSQL. Parent and child logins, class scheduling, homework review and Zoom webhooks.",s:["React","TypeScript","Node.js","PostgreSQL","Webhooks"],u:"https://github.com/raghavsharmatech-rgb/Stemify",l:"View on GitHub ↗"},
- {i:"AG",t:"Production agent systems at workxx.io",d:"Agent orchestration with retrieval, tool calling, guardrails and tracing. Built so a bad model output can't turn into a bad action, and every run can be debugged step by step.",s:["Agents","RAG","Guardrails","Observability"],u:"https://www.linkedin.com/in/raghav-sharma-ai/",l:"Ask me about it ↗"}
-];
-document.getElementById('projGrid').innerHTML=projs.map(p=>`<div class="card"><div class="ic">${p.i}</div><h3>${p.t}</h3><p>${p.d}</p><div class="tags" style="margin-bottom:18px">${p.s.map(x=>`<span>${x}</span>`).join('')}</div><a class="more" href="${p.u}">${p.l}</a></div>`).join('');
-
-const posts=[
- ["Java skills, new names","Circuit breakers, rate limiters, DTO validation: the backend patterns that become model fallbacks, token budgets and output schemas."],
+$('postGrid').innerHTML=[
+ ["What backend habits save AI projects","Retries, timeouts, logging every step, tests before changes, and validating inputs and outputs. 27,000+ impressions."],
+ ["Java skills, new names","Circuit breakers, rate limiters and DTO validation become model fallbacks, token budgets and output schemas."],
  ["Idempotency for agent tool calls","Why a retry in an agent can send the same email twice, and how idempotency keys and check-before-write stop it."],
- ["Backend habits that save AI projects","Retries, timeouts, logging every step, tests before changes, and validating inputs and outputs."],
  ["Evals for backend engineers","An eval is a test suite for something that doesn't give the same answer twice. How to start with a small golden set."]
-];
-document.getElementById('postGrid').innerHTML=posts.map(([t,d])=>`<a class="card post" href="https://www.linkedin.com/in/raghav-sharma-ai/recent-activity/all/"><h3>${t}</h3><p>${d}</p><span>Read on LinkedIn ↗</span></a>`).join('');
+].map(([t,d])=>`<a class="card post" href="https://www.linkedin.com/in/raghav-sharma-ai/recent-activity/all/"><h3>${t}</h3><p>${d}</p><span>Read on LinkedIn ↗</span></a>`).join('');
+
+/* typing roles */
+const roles=["AI Engineer","Agentic AI builder","Java + Spring Boot backend","Forward Deployed Engineer"];
+const tEl=$('type');
+if(!reduce){let r=0,i=roles[0].length,del=true;
+ const tick=()=>{const w=roles[r];
+  if(del){i--;if(i<=0){del=false;r=(r+1)%roles.length}}
+  else{i++;if(i>=roles[r].length){del=true;tEl.innerHTML='<b>'+roles[r]+'</b>';return setTimeout(tick,1800)}}
+  tEl.innerHTML='<b>'+roles[r].slice(0,Math.max(i,0))+'</b>';setTimeout(tick,del?40:75)};
+ tEl.innerHTML='<b>'+roles[0]+'</b>';setTimeout(tick,1800)}
+else tEl.innerHTML='<b>AI Engineer</b>';
+
+/* eval log in hero */
+const log=[["✓ valid_json      100%","#34d399"],["✓ retrieval hit    0.92","#34d399"],["✓ guardrails       pass","#34d399"],["✓ trace saved   7f3a","#a3aac2"]];
+const ev=$('evlog');const NS='http://www.w3.org/2000/svg';
+const draw=n=>{ev.querySelectorAll('.l').forEach(e=>e.remove());log.slice(0,n).forEach(([t,c],k)=>{const e=document.createElementNS(NS,'text');e.setAttribute('x',54);e.setAttribute('y',376+k*20);e.setAttribute('fill',c);e.setAttribute('class','l');e.textContent=t;ev.appendChild(e)})};
+if(reduce)draw(4);else{let n=0;const step=()=>{n=n>=log.length+2?0:n+1;draw(Math.min(n,log.length));setTimeout(step,n>=log.length?1600:650)};step()}
+
+/* counters */
+const cnts=[...document.querySelectorAll('.cnt')];
+if(!reduce){cnts.forEach(c=>{const n=+c.dataset.n;let v=0;c.textContent=0;const s=Math.max(1,Math.ceil(n/30));const iv=setInterval(()=>{v=Math.min(n,v+s);c.textContent=v;if(v>=n)clearInterval(iv)},35)})}
+
+/* scroll progress + active nav */
+const prog=$('prog'),links=[...document.querySelectorAll('#navl a')];
+const secs=links.map(a=>document.querySelector(a.getAttribute('href')));
+const onScroll=()=>{const h=document.documentElement;prog.style.width=(h.scrollTop/(h.scrollHeight-h.clientHeight)*100)+'%';
+ let cur=-1;secs.forEach((s,k)=>{if(s&&s.getBoundingClientRect().top<120)cur=k});links.forEach((a,k)=>a.classList.toggle('on',k===cur))};
+addEventListener('scroll',onScroll,{passive:true});onScroll();
+
+/* copy email */
+$('cp').addEventListener('click',async()=>{try{await navigator.clipboard.writeText('raghavsharmatech@gmail.com');$('cp').textContent='Copied ✓'}catch(e){$('cp').textContent='raghavsharmatech@gmail.com'}setTimeout(()=>$('cp').textContent='Copy email',2200)});
 }
 </script>
 </body>
