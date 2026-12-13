@@ -51,7 +51,7 @@ nav .btn{min-height:40px;padding:0 16px;font-size:14px}
 <nav><div class="wrap">
  <a class="logo" href="#top">Raghav<b>.</b></a>
  <ul id="navl"><li><a href="#why">Why me</a></li><li><a href="#work">Case studies</a></li><li><a href="#map">Java → AI</a></li><li><a href="#exp">Experience</a></li><li><a href="#writing">Writing</a></li><li><a href="#contact">Contact</a></li></ul>
- <a class="btn p" href="tel:+17059755389">Call me</a>
+ <span style="display:flex;gap:8px"><a class="btn" href="https://raghavsharmatech-rgb.github.io/Raghav_Sharma_Resume.pdf">Resume</a><a class="btn p" href="tel:+17059755389">Call me</a></span>
 </div><div id="prog"></div></nav>
 
 <style>
@@ -83,10 +83,11 @@ nav .btn{min-height:40px;padding:0 16px;font-size:14px}
   <div class="badge"><span class="dot"></span>Open to work · can start immediately</div>
   <h1>I build AI agents that work in production, not just in demos.</h1>
   <p class="role" aria-live="polite"><span id="type">AI Engineer</span><span class="caret"></span></p>
-  <p class="sub">I'm Raghav Sharma. 5+ years shipping Java, Spring Boot and microservices, now building agentic AI with RAG, evals and guardrails. I bring backend discipline to LLM products so they're reliable, measurable and safe.</p>
+  <p class="sub">I'm Raghav Sharma. 5+ years shipping Java, Spring Boot, Kafka and microservices for clients like Ford and Siemens, now building agentic AI with MCP, RAG, evals and guardrails. I bring backend discipline to LLM products so they're reliable, measurable and safe.</p>
   <div class="cta">
    <a class="btn p" href="tel:+17059755389">📞 Call 705-975-5389</a>
-   <a class="btn" href="#work">See case studies</a>
+   <a class="btn" href="https://raghavsharmatech-rgb.github.io/Raghav_Sharma_Resume.pdf">⬇ Resume (PDF)</a>
+   <a class="btn" href="#work">Case studies</a>
    <a class="btn" href="https://www.linkedin.com/in/raghav-sharma-ai/">LinkedIn ↗</a>
   </div>
   <div class="facts"><span>Toronto area</span><span>Open work permit</span><span>Hybrid, on-site or remote</span><span>Will relocate in Canada</span></div>
@@ -131,7 +132,7 @@ nav .btn{min-height:40px;padding:0 16px;font-size:14px}
 </style>
 <section class="strip" aria-label="Key facts"><div class="wrap">
  <div><b><span class="cnt" data-n="5">5</span><i>+</i></b><span>years of Java and Spring Boot</span></div>
- <div><b><span class="cnt" data-n="4">4</span> yrs</b><span>enterprise delivery at Infosys</span></div>
+ <div><b><span class="cnt" data-n="4">4</span> cos</b><span>incl. an LMS for Ford and Siemens</span></div>
  <div><b><span class="cnt" data-n="28">28</span>K<i>+</i></b><span>impressions on my AI engineering posts</span></div>
  <div><b>Day <span class="cnt" data-n="1">1</span></b><span>available, no notice period</span></div>
 </div></section>
@@ -237,14 +238,14 @@ failures:
 
  <article class="cs">
   <div>
-   <div class="kind">Current role · workxx.io</div>
-   <h3>Production AI agents at a startup</h3>
+   <div class="kind">Current role · Agentic AI Engineer</div>
+   <h3>Production AI agents and agent harnesses</h3>
    <dl>
-    <dt>My scope</dt><dd>Agent orchestration, retrieval (RAG), evals and testing, guardrails, backend APIs, integrations, observability and CI/CD.</dd>
+    <dt>My scope</dt><dd>Multi-agent workflows (planner, executor, reviewer) with LangGraph, LangChain4j and Spring AI. MCP servers in Java and Python that expose internal APIs and databases to agents. RAG on pgvector and Elasticsearch.</dd><dt>Platform</dt><dd>A Spring Boot gateway in front of Claude, GPT and AWS Bedrock with model routing, rate limiting and fallback. OpenTelemetry and LangSmith tracing, deployed with Docker and Kubernetes on AWS.</dd>
     <dt>How I approach it</dt><dd>Every agent step is traced. Tool calls are validated and safe to retry. Prompt and model changes go through evals before they ship.</dd>
-    <dt>Stack</dt><dd>Python, TypeScript and Node, LLM APIs.</dd>
+    
    </dl>
-   <div class="tags"><span>Agents</span><span>RAG</span><span>Evals</span><span>Guardrails</span><span>Observability</span><span>CI/CD</span></div>
+   <div class="tags"><span>LangGraph</span><span>Spring AI</span><span>MCP</span><span>Claude Agent SDK</span><span>pgvector</span><span>OpenTelemetry</span><span>Kubernetes</span></div>
   </div>
   <div class="term"><div class="bar"><i></i><i></i><i></i>&nbsp; principles I build agents by</div>
 <pre><span class="ok">✓</span> retries + timeouts on every LLM call
@@ -304,7 +305,7 @@ failures:
  <div class="tl" id="jobs"></div>
  <div class="edu">
   <div class="card"><h3>B.E., Computer Science</h3><p>University of Delhi</p></div>
-  <div class="card"><h3>Postgraduate, Project Management</h3><p>Algoma University, Ontario · 2023 – 2025</p></div>
+  <div class="card"><h3>Postgraduate Diploma, Project Management</h3><p>Algoma University, Canada</p></div>
   <div class="card"><h3>Microsoft Certified</h3><p>Azure AI Fundamentals</p></div>
  </div>
 </div></section>
@@ -346,6 +347,7 @@ footer .wrap{display:flex;flex-wrap:wrap;justify-content:space-between;gap:10px}
  </div>
  <div class="cta">
   <a class="btn p" href="tel:+17059755389">📞 Call now</a>
+  <a class="btn" href="https://raghavsharmatech-rgb.github.io/Raghav_Sharma_Resume.pdf">⬇ Download resume</a>
   <button class="btn" id="cp" type="button">Copy email</button>
   <a class="btn" href="https://www.linkedin.com/in/raghav-sharma-ai/">LinkedIn ↗</a>
   <a class="btn" href="https://github.com/raghavsharmatech-rgb">GitHub ↗</a>
@@ -360,7 +362,7 @@ const $=id=>document.getElementById(id);
 const reduce=matchMedia('(prefers-reduced-motion: reduce)').matches;
 
 $('whyGrid').innerHTML=[
- ["{}","Backend discipline","Retries, timeouts, validation, idempotency and tracing are habits from 5+ years of Java microservices, not an afterthought."],
+ ["{}","Backend discipline","Retries, timeouts, validation, idempotency and tracing are habits from 5+ years of Java microservices for clients like Ford and Siemens."],
  ["✓","Evals before changes","Golden datasets and automated checks, so every prompt or model change shows whether quality went up or down."],
  ["⛨","Guardrails that hold","Structured outputs, policy checks and human approval where it matters, so a bad output never becomes a bad action."],
  ["→","Ready now","Open work permit, no notice period, and open to hybrid, on-site or remote roles anywhere in Canada."]
@@ -378,18 +380,19 @@ $('mapRows').innerHTML=[
 ].map(([a,as,b,bs])=>`<div class="row"><div>${a}${as?`<small>${as}</small>`:''}</div><i aria-hidden="true">→</i><div class="ai">${b}${bs?`<small>${bs}</small>`:''}</div></div>`).join('');
 
 $('skillGrid').innerHTML=[
- ["AI engineering",["LLM APIs","Agent orchestration","RAG","Evals","Guardrails","LangGraph","Tool calling"]],
- ["Backend",["Java","Spring Boot","Microservices","REST APIs","Python","TypeScript","Node.js"]],
- ["Data",["PostgreSQL","SQL","Vector search","Embeddings"]],
- ["Cloud & DevOps",["AWS","Azure","Docker","Git","CI/CD"]],
- ["Reliability",["Observability","Tracing","Retries & timeouts","Idempotency","Testing"]],
- ["Frontend",["React","TypeScript","Vite"]]
+ ["Agentic AI & LLM",["LangGraph","LangChain4j","Spring AI","Claude Agent SDK","OpenAI Agents SDK","MCP","RAG","Evals","Guardrails"]],
+ ["Java backend",["Java 8–21","Spring Boot","Spring Security","Spring Cloud","Hibernate / JPA","Microservices","REST","OAuth2 / JWT"]],
+ ["Messaging & data",["Apache Kafka","ActiveMQ","PostgreSQL","Cassandra","Elasticsearch","pgvector","Oracle"]],
+ ["Cloud & DevOps",["AWS","AWS Bedrock","Docker","Kubernetes","OpenShift","Jenkins","GitHub Actions"]],
+ ["Observability & testing",["OpenTelemetry","LangSmith","JUnit 5","Mockito","Selenium"]],
+ ["Also",["Python","TypeScript","Node.js","React","SQL"]]
 ].map(([t,tags])=>`<div class="card"><h3>${t}</h3><div class="tags">${tags.map(x=>`<span>${x}</span>`).join('')}</div></div>`).join('');
 
 $('jobs').innerHTML=[
- {now:1,when:"Aug 2026 – Present",t:"AI Engineer",o:"workxx.io · Startup",b:["Build agentic AI systems: agent orchestration, RAG and retrieval, tool integrations","Own evals and testing, guardrails and observability for LLM features","Ship backend APIs and CI/CD pipelines for AI services"],s:["Python","TypeScript","Node.js","LLM APIs","RAG","Evals"]},
- {when:"Oct 2025 – Aug 2026",t:"Software Developer",o:"Hazelview Investments · Toronto",b:["Built and maintained backend services in Java and Spring Boot for a real-estate investment firm"],s:["Java","Spring Boot","SQL"]},
- {when:"Jul 2019 – Jun 2023",t:"Software Engineer",o:"Infosys · Bangalore, India",b:["Four years building enterprise backend systems with Java, Spring Boot, microservices and REST APIs","Worked across the full delivery cycle: design, development, testing and production support"],s:["Java","Spring Boot","Microservices","REST","PostgreSQL"]}
+ {now:1,when:"Aug 2026 – Present",t:"AI Engineer",o:"workxx.io · Startup",b:["Build multi-agent workflows with LangGraph, LangChain4j and Spring AI, and agent harnesses with the Claude Agent SDK and OpenAI Agents SDK","Built MCP servers in Java and Python to expose internal APIs and databases to agents","Evaluation harnesses with golden datasets, LLM-as-judge and regression tests in CI; OpenTelemetry and LangSmith tracing","Spring Boot LLM gateway for Claude, GPT and AWS Bedrock with routing, rate limiting and fallback"],s:["Java 21","Python","Spring AI","LangGraph","MCP","RAG","Kubernetes"]},
+ {when:"Oct 2025 – Aug 2026",t:"Java & AI Developer",o:"Hazelview Investments · Toronto",b:["Microservices and REST APIs for investment portfolio and financial management apps with Java 21, Spring Boot and Spring Cloud","Event-driven architecture with Apache Kafka; security with Spring Security, OAuth2 and JWT","Tuned PostgreSQL queries for faster responses; Docker, Kubernetes/OpenShift and CI/CD with Jenkins and GitHub Actions"],s:["Java 21","Spring Boot","Kafka","PostgreSQL","Kubernetes"]},
+ {when:"May 2021 – Jun 2023",t:"Software Engineer",o:"Infosys · Bengaluru, India",b:["Backend for an enterprise Learning Management Platform used by global clients including Ford and Siemens","Migrated applications from Java 16 to Java 17; built notification services for email, SMS, push and real-time messaging","Event-driven components with Kafka; SOAP and REST integrations; AWS and third-party API automation"],s:["Java 17","Spring Boot","Kafka","Cassandra","Elasticsearch","AWS"]},
+ {when:"Jul 2019 – May 2021",t:"Software Engineer",o:"Platina Software · Delhi, India",b:["Backend for a configurable Laboratory Research Management System: workflows, orders, reports and sample management","Async processing with ActiveMQ, email and reporting modules, PostgreSQL design and tuning, Jenkins CI/CD"],s:["Java 8","Spring","Hibernate","ActiveMQ","PostgreSQL"]}
 ].map(j=>`<article class="card job${j.now?' now':''}"><div class="when">${j.when}</div><h3>${j.t}</h3><div class="org">${j.o}</div><ul>${j.b.map(x=>`<li>${x}</li>`).join('')}</ul><div class="tags">${j.s.map(x=>`<span>${x}</span>`).join('')}</div></article>`).join('');
 
 $('postGrid').innerHTML=[
