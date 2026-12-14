@@ -1,0 +1,110 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>From Java backend to AI engineer: a practical guide | Raghav Sharma</title>
+<meta name="description" content="How I moved from Java and Spring Boot backend work into an AI engineer role, and what I'd focus on if I started again.">
+<meta property="og:title" content="From Java backend to AI engineer: a practical guide">
+<meta property="og:description" content="What to learn, what to build, and how to show it. Written by Raghav Sharma, AI Engineer with a 5-year Java background.">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&family=JetBrains+Mono:wght@400;500&display=swap" rel="stylesheet">
+<style>
+:root{color-scheme:dark;--bg:#090c17;--card:#131a2e;--line:#242c47;--ink:#eef0f7;--dim:#a3aac2;--mute:#6f7796;--ac:#a78bfa;--ac2:#5eead4}
+*{box-sizing:border-box}
+body{margin:0;background:var(--bg);color:var(--ink);font:17px/1.7 Inter,system-ui,sans-serif}
+a{color:var(--ac2)}
+.wrap{max-width:760px;margin:0 auto;padding:clamp(28px,6vw,64px) 20px 80px}
+.top{display:flex;justify-content:space-between;align-items:center;gap:12px;margin-bottom:40px;font-size:15px}
+.top a{color:var(--dim);text-decoration:none}.top a:hover{color:var(--ink)}
+.kick{font:500 13px 'JetBrains Mono',monospace;color:var(--ac2);letter-spacing:.06em;text-transform:uppercase}
+h1{font-size:clamp(32px,6vw,48px);line-height:1.1;letter-spacing:-.02em;margin:10px 0 16px}
+h2{font-size:24px;letter-spacing:-.01em;margin:48px 0 10px;line-height:1.25}
+h2 span{color:var(--ac);font:500 15px 'JetBrains Mono',monospace;margin-right:8px}
+p{margin:0 0 16px;color:#d6d9e6}
+.lede{font-size:19px;color:var(--dim)}
+ul{padding-left:22px;margin:0 0 16px}li{margin-bottom:8px;color:#d6d9e6}
+b{color:var(--ink)}
+.card{background:var(--card);border:1px solid var(--line);border-radius:16px;padding:20px 22px;margin:20px 0}
+table{width:100%;border-collapse:collapse;font-size:15px;margin:8px 0 16px}
+td{padding:10px 12px;border-bottom:1px solid var(--line);vertical-align:top}
+td:first-child{color:var(--dim);width:45%}
+td:last-child{color:var(--ink)}
+code{font:14px 'JetBrains Mono',monospace;background:#1a2240;padding:2px 6px;border-radius:6px}
+.cta{display:flex;flex-wrap:wrap;gap:10px;margin-top:20px}
+.btn{display:inline-flex;align-items:center;min-height:46px;padding:0 18px;border-radius:12px;font:600 15px Inter,sans-serif;text-decoration:none;border:1px solid var(--line);background:var(--card);color:var(--ink)}
+.btn.p{background:var(--ac);color:#150c30;border-color:var(--ac)}
+.foot{margin-top:56px;padding-top:24px;border-top:1px solid var(--line);color:var(--mute);font-size:14px}
+</style>
+</head>
+<body>
+<div class="wrap">
+<div class="top"><a href="https://raghavsharmatech-rgb.github.io/">← Raghav Sharma</a><a href="https://www.linkedin.com/in/raghav-sharma-ai/">LinkedIn</a></div>
+
+<div class="kick">A practical guide</div>
+<h1>From Java backend to AI engineer</h1>
+<p class="lede">I spent 5 years writing Java and Spring Boot, then moved into an AI engineer role at a startup. A lot of people have asked me how. This is what actually helped, and what I'd focus on if I started again.</p>
+
+<h2><span>01</span>You're closer than you think</h2>
+<p>Most production AI work isn't training models. It's the system around the model: getting it the right context, checking what it returns, handling failures, and logging every step. That is backend work. The model is one component that sometimes makes things up, so you treat its output like untrusted input.</p>
+<table>
+<tr><td>Circuit breaker</td><td>Model fallback when the LLM is down or slow</td></tr>
+<tr><td>Rate limiter</td><td>Token budget per request</td></tr>
+<tr><td>DTO validation</td><td>Structured output schema</td></tr>
+<tr><td>Unit tests</td><td>Evals</td></tr>
+<tr><td>Distributed tracing</td><td>Agent traces (every prompt, tool call, result)</td></tr>
+<tr><td>Idempotent endpoints</td><td>Idempotent tool calls</td></tr>
+<tr><td>Feature flags</td><td>Prompt versions you can roll back</td></tr>
+</table>
+<p>Don't drop backend to "become AI". Add AI on top of it. That combination is what teams are short on.</p>
+
+<h2><span>02</span>What to learn, in this order</h2>
+<ul>
+<li><b>Calling LLM APIs properly.</b> Messages, system prompts, temperature, streaming, and <b>structured output</b> (JSON that matches a schema). Validate it and retry on failure.</li>
+<li><b>Tool calling.</b> Let the model call your functions. This is the core of every agent. Start with one tool, then several.</li>
+<li><b>RAG.</b> Chunking, embeddings, a vector store, retrieval, then putting the results in the prompt. Learn why retrieval fails before you tune the prompt.</li>
+<li><b>Evals.</b> A small golden set of real inputs with what a good answer looks like. Code checks first (valid JSON, right tool called), then an LLM judge for the rest. Write the examples before you change the prompt.</li>
+<li><b>Guardrails and observability.</b> Input and output checks, permissions per tool, a human approval step for anything that can't be undone, and traces you can actually read.</li>
+<li><b>Agent frameworks, last.</b> Once you understand the loop yourself, LangGraph, LangChain4j or Spring AI make more sense and you'll know what they're doing for you.</li>
+</ul>
+<div class="card"><b>Java devs:</b> you don't have to switch languages to start. <code>Spring AI</code> and <code>LangChain4j</code> let you build all of this in Java. Learn enough Python to read examples and run notebooks, because most docs and research start there.</div>
+
+<h2><span>03</span>Build one project end to end</h2>
+<p>One finished project beats five tutorials. Pick something with real inputs, for example an assistant that answers questions over a set of documents and can call one or two tools.</p>
+<ul>
+<li>Expose it as an API, the way you'd build any service.</li>
+<li>Add an eval set of 20 good examples and run it on every change.</li>
+<li>Log each step so you can explain a bad answer.</li>
+<li>Write a README that shows the eval results, including what still fails. Honest failure cases impress interviewers more than a perfect demo.</li>
+</ul>
+<p>You can see how I did this in <a href="https://raghavsharmatech-rgb.github.io/#work">my case studies</a>.</p>
+
+<h2><span>04</span>Show it</h2>
+<ul>
+<li><b>Rewrite your resume around outcomes in AI terms</b> but keep your backend depth visible. "Built retries, timeouts and tracing for an LLM service" is a strong line.</li>
+<li><b>Post what you learn</b> on LinkedIn, in plain words. Short, specific posts about one lesson do better than general hype, and they bring people to you.</li>
+<li><b>Put the project on GitHub</b> with the README and eval output front and center.</li>
+<li><b>Apply to roles that value both:</b> AI Engineer, Applied AI, Forward Deployed Engineer, and backend roles on teams building with LLMs.</li>
+</ul>
+
+<h2><span>05</span>A 6-week starting plan</h2>
+<ul>
+<li><b>Week 1:</b> LLM APIs, prompts, structured output.</li>
+<li><b>Week 2:</b> Tool calling, a simple agent loop.</li>
+<li><b>Week 3:</b> RAG over your own documents.</li>
+<li><b>Week 4:</b> Evals: golden set, code checks, LLM judge.</li>
+<li><b>Week 5:</b> Guardrails, tracing, deploy it.</li>
+<li><b>Week 6:</b> README, resume update, first LinkedIn post about what you built.</li>
+</ul>
+<p>Go at your own pace. The order matters more than the timeline.</p>
+
+<div class="card">
+<p style="margin:0 0 4px"><b>Questions?</b> Message me on LinkedIn. I read everything, even if I'm slow to reply.</p>
+<div class="cta"><a class="btn p" href="https://www.linkedin.com/in/raghav-sharma-ai/">Connect on LinkedIn</a><a class="btn" href="https://raghavsharmatech-rgb.github.io/">See my portfolio</a></div>
+</div>
+
+<div class="foot">Raghav Sharma · AI Engineer · Toronto area</div>
+</div>
+<script>if(location.hostname.endsWith("github.io")){var g=document.createElement("script");g.async=1;g.src="https://gc.zgo.at/count.js";g.dataset.goatcounter="https://raghavsharmatech.goatcounter.com/count";document.body.appendChild(g);}</script>
+</body>
+</html>
